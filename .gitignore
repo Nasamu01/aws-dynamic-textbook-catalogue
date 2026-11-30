@@ -1,0 +1,29 @@
+# Python virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Sensitive configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.env
+secrets/
+credentials
+credentials.json
+
+# Logs
+*.log
+
+# AWS credentials
+.aws/
+
+# Operating system files
+.DS_Store
+Thumbs.db

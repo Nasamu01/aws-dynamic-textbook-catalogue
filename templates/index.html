@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hiddekel-Pishon Textbook Catalogue</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f4f8;
+            color: #243447;
+        }
+        header {
+            background: #142b49;
+            color: white;
+            padding: 35px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 25px;
+        }
+        form {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 25px;
+        }
+        input {
+            flex: 1;
+            min-width: 0;
+            padding: 14px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+        }
+        button {
+            background: #142b49;
+            color: white;
+            border: none;
+            padding: 14px 22px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+        .catalogue {
+            display: grid;
+            grid-template-columns:
+                repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .book {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #00000012;
+        }
+        .price {
+            color: #142b49;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .available {
+            color: #16803c;
+        }
+        .unavailable {
+            color: #c62828;
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Hiddekel-Pishon</h1>
+    <p>Cambridge Textbook Catalogue</p>
+    <p>Abuja, Nigeria</p>
+</header>
+
+<main class="container">
+
+    <form method="GET" action="/">
+        <input type="search"
+               name="search"
+               placeholder="Search textbooks..."
+               value="{{ search }}">
+        <button type="submit">Search</button>
+    </form>
+
+    <p>{{ books|length }} textbook(s) found |
+       <a href="/">View all books</a></p>
+
+    <div class="catalogue">
+        {% for book in books %}
+        <div class="book">
+            <h2>{{ book.title }}</h2>
+
+            <p class="price">
+                &#8358;{{ "{:,.2f}".format(book.price) }}
+            </p>
+
+            {% if book.stock > 0 %}
+            <p class="available">
+                {{ book.stock }} copies in stock
+            </p>
+            {% else %}
+            <p class="unavailable">
+                Out of stock
+            </p>
+            {% endif %}
+
+            <small>Book ID: {{ book.book_id }}</small>
+        </div>
+        {% else %}
+        <p>No textbooks match your search.</p>
+        {% endfor %}
+    </div>
+
+</main>
+
+<footer>
+    Hiddekel-Pishon Trading Company Limited
+    <p>Powered by AWS EC2 and Amazon RDS</p>
+</footer>
+
+</body>
+</html>

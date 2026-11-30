@@ -1,0 +1,184 @@
+# AWS Dynamic Textbook Catalogue
+
+## Project Overview
+
+A cloud-hosted, database-driven textbook catalogue
+developed for Hiddekel-Pishon Trading Company Limited,
+Abuja, Nigeria.
+
+This project demonstrates the migration of a static
+HTML website into a dynamic Python Flask application
+integrated with Amazon RDS MySQL.
+
+## Project Objectives
+
+- Deploy a web application on Amazon EC2.
+- Integrate a private Amazon RDS MySQL database.
+- Implement secure database connectivity.
+- Configure Apache as a reverse proxy.
+- Deploy Flask using Gunicorn.
+- Configure persistent services using systemd.
+- Apply AWS security and least privilege principles.
+
+## Technologies Used
+
+- Amazon EC2
+- Amazon RDS MySQL
+- Amazon VPC
+- AWS IAM
+- AWS Security Groups
+- Amazon Linux 2023
+- Python
+- Flask
+- PyMySQL
+- Gunicorn
+- Apache HTTP Server
+- HTML and CSS
+- SQL
+- systemd
+- Git and GitHub
+
+## Application Features
+
+- Dynamic textbook catalogue
+- Database-driven textbook information
+- Textbook search functionality
+- Prices displayed in Nigerian Naira
+- Stock availability
+- Responsive catalogue interface
+- Persistent application services
+
+## Architecture
+
+Internet Users
+      |
+      | HTTP - Port 80
+      v
+Amazon EC2 - Apache Reverse Proxy
+      |
+      | localhost - Port 8000
+      v
+Gunicorn and Python Flask
+      |
+      | TLS - Port 3306
+      v
+Private Amazon RDS MySQL Database
+
+## Security Implementation
+
+- Restricted SSH access.
+- Private RDS database.
+- Security group-based database access.
+- Least privilege database application user.
+- TLS-encrypted database connections.
+- Database certificate and hostname verification.
+- Parameterized SQL queries.
+- Environment-based database credentials.
+- Sensitive files excluded using .gitignore.
+- Gunicorn accessible only through localhost.
+
+## Database Design
+
+Database: textbook_catalogue
+
+Table: books
+
+Columns:
+
+- book_id: Primary key
+- title: Textbook title
+- publisher: Book publisher
+- price: Textbook price
+- stock: Available quantity
+- created_at: Record creation timestamp
+
+## Repository Structure
+
+    textbook-app/
+    |-- app.py
+    |-- test_db.py
+    |-- requirements.txt
+    |-- schema.sql
+    |-- seed.sql
+    |-- .env.example
+    |-- .gitignore
+    |-- README.md
+    |-- templates/
+        |-- index.html
+
+## Database Setup
+
+Use schema.sql to create the database structure.
+
+Use seed.sql to populate a new, empty demonstration
+database with six sample textbook records.
+
+Database setup requires an appropriately privileged
+database administrator account.
+
+The application account requires read-only access.
+
+## Environment Configuration
+
+Use .env.example as a reference for the required
+environment variables.
+
+Configure the actual variables securely in the
+deployment environment.
+
+Never commit real credentials to GitHub.
+
+## Deployment Status
+
+The application has been deployed and tested on AWS.
+
+This is an educational cloud engineering project
+using demonstration textbook data.
+
+## Current Limitations
+
+- Single EC2 application server.
+- Public website currently uses HTTP.
+- No administrative inventory management interface.
+- No automated deployment pipeline.
+
+## Future Improvements
+
+- HTTPS encryption using TLS certificates.
+- Application Load Balancer.
+- EC2 Auto Scaling.
+- AWS Secrets Manager.
+- Amazon CloudWatch monitoring and alarms.
+- Automated CI/CD deployment.
+- Administrative inventory management.
+- Infrastructure as Code using Terraform.
+
+## Skills Demonstrated
+
+- Cloud infrastructure deployment
+- Linux system administration
+- Cloud networking
+- Database administration
+- Application deployment
+- Cloud security
+- Reverse proxy configuration
+- Application troubleshooting
+- Technical documentation
+
+## Author
+
+Nasamu Udo
+
+Cloud Engineering | Applied AI | SaaS Development
+
+## Disclaimer
+
+This project is an educational demonstration.
+Textbook prices and stock quantities are sample data.
+
+## Detailed Documentation
+
+- [AWS Architecture Diagram](docs/architecture.md)
+- [Deployment Guide](docs/deployment.md)
+- [Security Documentation](docs/security.md)
+- [Troubleshooting Guide](docs/troubleshooting.md)
