@@ -182,3 +182,67 @@ Textbook prices and stock quantities are sample data.
 - [Deployment Guide](docs/deployment.md)
 - [Security Documentation](docs/security.md)
 - [Troubleshooting Guide](docs/troubleshooting.md)
+
+## Monitoring and Observability
+
+The application infrastructure is monitored using Amazon
+CloudWatch and Amazon Simple Notification Service (SNS)
+in the AWS EU (Ireland) region, eu-west-1.
+
+### CloudWatch Dashboard
+
+A centralized monitoring dashboard was created to provide
+visibility into application infrastructure performance.
+
+The dashboard includes:
+
+- EC2 CPU Utilization
+- RDS CPU Utilization
+- RDS Database Connections
+- RDS Free Storage Space
+- EC2 Network Traffic (NetworkIn and NetworkOut)
+- EC2 and RDS Alarm Status
+
+### Automated Alerts
+
+Two CloudWatch CPU alarms were configured:
+
+- EC2 High CPU Utilization Alarm
+- RDS High CPU Utilization Alarm
+
+Both alarms are configured to trigger when CPU utilization
+exceeds 80% for two consecutive five-minute periods.
+
+Amazon SNS provides email notifications to the
+administrator when the configured alarm enters the ALARM state.
+
+### Monitoring Architecture
+
+![AWS Monitoring Architecture](docs/monitoring-architecture.png)
+
+### Monitoring Documentation
+
+- [CloudWatch Monitoring](docs/cloudwatch-monitoring.md)
+- [Alarm Configuration](docs/alarm-configuration.md)
+- [SNS Notifications](docs/sns-notifications.md)
+- [Monitoring Test Results](docs/monitoring-test-results.md)
+
+### Validation Status
+
+- CloudWatch dashboard creation: Completed
+- EC2 and RDS alarm creation: Completed
+- RDS manual alarm test: Successful
+- SNS email notification delivery: Successful
+- Live metric collection: Pending verification
+- Actual CPU threshold breach: Not yet tested
+
+### Skills Demonstrated
+
+- AWS infrastructure monitoring
+- CloudWatch metrics and dashboards
+- CloudWatch alarm configuration
+- Event-driven notifications using Amazon SNS
+- Infrastructure observability
+- Operational troubleshooting
+- Cloud cost awareness
+- Technical documentation using GitHub
