@@ -26,6 +26,8 @@ integrated with Amazon RDS MySQL.
 - Amazon RDS MySQL
 - Amazon VPC
 - AWS IAM
+- Amazon CloudWatch
+- Amazon Simple Notification Service (SNS)
 - AWS Security Groups
 - Amazon Linux 2023
 - Python
@@ -50,19 +52,21 @@ integrated with Amazon RDS MySQL.
 
 ## Architecture
 
+```text
 Internet Users
       |
       | HTTP - Port 80
       v
 Amazon EC2 - Apache Reverse Proxy
       |
-      | localhost - Port 8000
+      | Localhost - Port 8000
       v
 Gunicorn and Python Flask
       |
       | TLS - Port 3306
       v
 Private Amazon RDS MySQL Database
+```
 
 ## Security Implementation
 
@@ -233,8 +237,32 @@ administrator when the configured alarm enters the ALARM state.
 - EC2 and RDS alarm creation: Completed
 - RDS manual alarm test: Successful
 - SNS email notification delivery: Successful
-- Live metric collection: Pending verification
-- Actual CPU threshold breach: Not yet tested
+- EC2 live metric collection: Verified
+- RDS live metric collection: Verified
+- EC2 and RDS alarm states: OK during live validation
+- EC2 alarm threshold configuration: Verified
+- EC2 SNS notification action: Verified
+- Actual CPU threshold breach: Not tested
+
+### Live Monitoring Validation
+
+Live monitoring was successfully verified on December 2, 2026,
+after restarting the Amazon EC2 instance and Amazon RDS database.
+
+The dynamic textbook catalogue was accessible, and its database-driven
+search functionality operated successfully.
+
+CloudWatch displayed live CPU utilization, database connections,
+available database storage, and EC2 network traffic metrics.
+
+Both CPU alarms reported an OK state during validation.
+
+The EC2 alarm notification action was confirmed to target the
+textbook-monitoring-alerts Amazon SNS topic.
+
+An actual sustained CPU threshold breach was not tested.
+
+
 
 ### Skills Demonstrated
 
