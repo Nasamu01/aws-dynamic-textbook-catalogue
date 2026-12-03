@@ -152,7 +152,7 @@ using demonstration textbook data.
 - Application Load Balancer.
 - EC2 Auto Scaling.
 - AWS Secrets Manager.
-- Amazon CloudWatch monitoring and alarms.
+ - Advanced CloudWatch monitoring, application logs, and custom metrics.
 - Automated CI/CD deployment.
 - Administrative inventory management.
 - Infrastructure as Code using Terraform.
