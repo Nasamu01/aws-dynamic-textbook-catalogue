@@ -22,8 +22,6 @@ integrated with Amazon RDS MySQL.
 
 ## Technologies Used
 
-## Technologies Used
-
 ### AWS Cloud Infrastructure
 
 - Amazon EC2
