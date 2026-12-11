@@ -146,7 +146,7 @@ in the cloud, including:
 - Implement AWS Secrets Manager.
 - Restrict administrative access further.
 - Implement AWS Systems Manager Session Manager.
-- Configure CloudWatch logs and alarms.
+- Extend the existing CloudWatch monitoring and alarms with centralised application logs and additional production-level monitoring.
 - Enable and verify database encryption at rest.
 - Configure and test database backups.
 - Implement AWS WAF with a supported resource.
