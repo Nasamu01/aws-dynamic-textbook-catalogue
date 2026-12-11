@@ -274,3 +274,14 @@ An actual sustained CPU threshold breach was not tested.
 - Operational troubleshooting
 - Cloud cost awareness
 - Technical documentation using GitHub
+
+## Serverless Monitoring and Failure Handling
+
+On December 11, 2026, monitoring was extended to AWS Lambda execution errors and Amazon SQS visible failure-queue messages. Both alarms use a one-minute period and a threshold of at least one. Technical alerts are routed through the TextbookSystemErrorAlert SNS topic.
+
+- Lambda manual alarm notification: verified.
+- SQS metric-based detection, email notification and automatic recovery: verified using a synthetic message.
+- All four alarm configurations and three confirmed SNS email subscriptions: audited using AWS CLI.
+- Real Lambda execution failure and automatic failure-queue delivery: not verified by this monitoring test.
+
+See [Serverless monitoring and failure-queue validation](docs/serverless-monitoring-validation.md) for the architecture, configuration, test evidence summary and operational runbook.
