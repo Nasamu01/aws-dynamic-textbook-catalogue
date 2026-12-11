@@ -181,4 +181,4 @@ Review AWS Billing and Cost Explorer regularly.
 - Multi-AZ database deployment
 - Infrastructure as Code
 - CI/CD pipeline
-- CloudWatch monitoring and alarms
+- Enhanced CloudWatch monitoring, centralised application logging and additional production-level alarms
