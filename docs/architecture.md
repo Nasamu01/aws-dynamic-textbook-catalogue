@@ -85,3 +85,19 @@ The public website currently uses HTTP rather than HTTPS.
 
 High availability, load balancing and automated scaling
 are planned future improvements.
+
+## Monitoring and Observability Architecture
+
+The application infrastructure is complemented by an AWS monitoring and notification architecture using Amazon CloudWatch, AWS Lambda and Amazon SNS.
+
+The monitoring architecture is documented separately to distinguish application traffic flow from operational monitoring and automated notifications.
+
+![AWS Monitoring Architecture](monitoring-architecture.png)
+
+### Related Monitoring Documentation
+
+- [CloudWatch Monitoring](cloudwatch-monitoring.md)
+- [Alarm Configuration](alarm-configuration.md)
+- [SNS Notifications](sns-notifications.md)
+- [Monitoring Test Results](monitoring-test-results.md)
+- [Serverless Monitoring Validation](serverless-monitoring-validation.md)
