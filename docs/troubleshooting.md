@@ -326,3 +326,91 @@ Stopped resources can still incur charges.
 This guide includes encountered problems
 and potential troubleshooting scenarios.
 Not every failure scenario has been tested.
+
+---
+
+## 17. CloudWatch Metrics Not Displaying
+
+### Possible Causes
+
+- Incorrect AWS region.
+- Incorrect metric namespace or resource dimension.
+- EC2 or RDS instance is stopped.
+- Incorrect dashboard time range.
+- Delay in metric publication.
+
+### Solution
+
+- Confirm the AWS region is eu-west-1.
+- Verify the selected resource and metric.
+- Check the resource status.
+- Adjust the dashboard time range.
+- Allow sufficient time for metric publication.
+
+## 18. CloudWatch Alarm Not Triggering
+
+### Possible Causes
+
+- Incorrect alarm threshold.
+- Incorrect evaluation period.
+- Insufficient metric data.
+- Incorrect resource dimension.
+- Alarm actions are disabled.
+
+### Solution
+
+- Review the alarm configuration.
+- Verify the threshold and evaluation periods.
+- Inspect the alarm history.
+- Review missing data treatment.
+- Confirm alarm actions are enabled.
+
+## 19. SNS Email Notification Not Received
+
+### Possible Causes
+
+- Email subscription is pending confirmation.
+- Incorrect email address.
+- Notification was filtered as spam.
+- Incorrect SNS topic configured in the alarm.
+- Alarm has not transitioned into the configured state.
+
+### Solution
+
+- Verify the SNS subscription status.
+- Confirm the subscribed email address.
+- Check the spam or junk folder.
+- Verify the alarm's SNS action.
+- Review CloudWatch alarm history.
+- Perform a controlled notification test.
+
+## 20. AWS Lambda Monitoring Validation Failure
+
+### Possible Causes
+
+- Insufficient IAM permissions.
+- Incorrect function configuration.
+- Invalid test event.
+- Function execution timeout.
+- Incorrect SNS topic configuration, where applicable.
+
+### Solution
+
+- Review the Lambda execution results.
+- Inspect the associated CloudWatch logs.
+- Verify the execution role permissions.
+- Confirm the test event configuration.
+- Verify the SNS topic configuration, where applicable.
+- Correct the identified issue and repeat the test.
+
+Maintain least-privilege IAM permissions throughout troubleshooting.
+
+## 21. Related Monitoring Documentation
+
+- [CloudWatch Monitoring](cloudwatch-monitoring.md)
+- [Alarm Configuration](alarm-configuration.md)
+- [SNS Notifications](sns-notifications.md)
+- [Monitoring Test Results](monitoring-test-results.md)
+- [Serverless Monitoring Validation](serverless-monitoring-validation.md)
+
+The monitoring troubleshooting scenarios above are operational guidance. Not every failure scenario has been deliberately reproduced or tested.
