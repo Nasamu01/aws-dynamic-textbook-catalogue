@@ -119,17 +119,46 @@ Columns:
 
 ## Repository Structure
 
-    textbook-app/
-    |-- app.py
-    |-- test_db.py
-    |-- requirements.txt
-    |-- schema.sql
-    |-- seed.sql
-    |-- .env.example
-    |-- .gitignore
-    |-- README.md
-    |-- templates/
-        |-- index.html
+```text
+aws-dynamic-textbook-catalogue/
+├── app.py
+├── test_db.py
+├── requirements.txt
+├── schema.sql
+├── seed.sql
+├── .env.example
+├── .gitignore
+├── README.md
+├── templates/
+│   └── index.html
+└── docs/
+    ├── architecture.md
+    ├── deployment.md
+    ├── security.md
+    ├── troubleshooting.md
+    ├── cloudwatch-monitoring.md
+    ├── alarm-configuration.md
+    ├── sns-notifications.md
+    ├── monitoring-test-results.md
+    ├── monitoring-architecture.png
+    ├── serverless-monitoring-validation.md
+    └── evidence/
+```
+
+### Directory Overview
+
+- `app.py` — Main Flask application.
+- `test_db.py` — Database connectivity validation script.
+- `requirements.txt` — Python application dependencies.
+- `schema.sql` — Database structure.
+- `seed.sql` — Demonstration textbook records.
+- `.env.example` — Environment variable configuration template.
+- `.gitignore` — Excludes sensitive and unnecessary local files.
+- `templates/` — Application HTML templates.
+- `docs/` — Architecture, deployment, security, monitoring and operational documentation.
+- `docs/evidence/` — Visual evidence of implementation, testing and monitoring validation.
+- `README.md` — Main project overview and documentation index.
+
 
 ## Database Setup
 
