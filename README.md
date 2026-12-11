@@ -22,14 +22,32 @@ integrated with Amazon RDS MySQL.
 
 ## Technologies Used
 
+## Technologies Used
+
+### AWS Cloud Infrastructure
+
 - Amazon EC2
 - Amazon RDS MySQL
 - Amazon VPC
 - AWS IAM
+- AWS Security Groups
+
+### Monitoring and Serverless Services
+
 - Amazon CloudWatch
 - Amazon Simple Notification Service (SNS)
-- AWS Security Groups
+- AWS Lambda
+- Amazon Simple Queue Service (SQS)
+
+### Operating System and Administration
+
 - Amazon Linux 2023
+- AWS Command Line Interface (AWS CLI)
+- Linux Shell (Bash)
+- systemd
+
+### Application Development
+
 - Python
 - Flask
 - PyMySQL
@@ -37,8 +55,13 @@ integrated with Amazon RDS MySQL.
 - Apache HTTP Server
 - HTML and CSS
 - SQL
-- systemd
-- Git and GitHub
+
+### Version Control and Documentation
+
+- Git
+- GitHub
+- Markdown
+
 
 ## Application Features
 
