@@ -285,3 +285,22 @@ On December 11, 2026, monitoring was extended to AWS Lambda execution errors and
 - Real Lambda execution failure and automatic failure-queue delivery: not verified by this monitoring test.
 
 See [Serverless monitoring and failure-queue validation](docs/serverless-monitoring-validation.md) for the architecture, configuration, test evidence summary and operational runbook.
+
+## Monitoring and Incident Recovery Evidence
+
+The project includes practical implementation and validation of AWS infrastructure monitoring, serverless error notifications and failure-queue recovery.
+
+### Implementation Evidence
+
+- CloudWatch monitoring for EC2, RDS, Lambda and SQS.
+- SNS email notification delivery.
+- Controlled Lambda alarm notification testing.
+- Automatic SQS failure-queue alarm detection.
+- SQS message inspection and cleanup.
+- Automatic CloudWatch alarm recovery.
+- Resource shutdown and cloud cost management.
+
+### Technical Documentation
+
+- [Serverless Monitoring and Failure Queue Validation](docs/serverless-monitoring-validation.md)
+- [Visual Evidence and Implementation Screenshots](docs/evidence/README.md)
