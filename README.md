@@ -12,13 +12,48 @@ integrated with Amazon RDS MySQL.
 
 ## Project Objectives
 
-- Deploy a web application on Amazon EC2.
+### Cloud Infrastructure and Application Deployment
+
+- Deploy a dynamic web application on Amazon EC2.
+- Migrate a static HTML website to a database-driven Python Flask application.
 - Integrate a private Amazon RDS MySQL database.
-- Implement secure database connectivity.
 - Configure Apache as a reverse proxy.
 - Deploy Flask using Gunicorn.
-- Configure persistent services using systemd.
-- Apply AWS security and least privilege principles.
+- Configure persistent application services using systemd.
+
+### Cloud Security
+
+- Implement secure database connectivity using TLS encryption.
+- Apply AWS security group configurations and least privilege principles.
+- Restrict database access to authorized application resources.
+- Protect sensitive credentials using environment-based configuration.
+- Implement parameterized SQL queries to mitigate SQL injection risks.
+
+### Monitoring and Observability
+
+- Implement centralized infrastructure monitoring using Amazon CloudWatch.
+- Monitor EC2 and RDS performance metrics.
+- Configure CloudWatch dashboards and automated alarms.
+- Implement email notifications using Amazon SNS.
+- Validate live infrastructure metrics and alarm configurations.
+
+### Serverless Monitoring and Failure Handling
+
+- Configure monitoring for AWS Lambda execution errors.
+- Monitor Amazon SQS failure-queue messages.
+- Implement automated technical error notifications.
+- Validate failure-queue alarm detection using controlled test messages.
+- Demonstrate message inspection, cleanup and automatic alarm recovery.
+
+### Cloud Operations and Documentation
+
+- Perform infrastructure and application troubleshooting.
+- Apply cloud resource and cost management practices.
+- Audit AWS resource configurations using the AWS CLI.
+- Document architecture, deployment, security and operational procedures.
+- Maintain technical documentation and implementation evidence using GitHub.
+- Develop a practical cloud engineering portfolio based on a real-world business use case.
+
 
 ## Technologies Used
 
