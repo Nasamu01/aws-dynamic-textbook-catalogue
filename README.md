@@ -367,18 +367,6 @@ using demonstration textbook data.
 - GitHub provides version control and a platform for demonstrating practical engineering experience.
 - Implementation evidence and test results strengthen the credibility of a technical portfolio.
 
-
-## Author
-
-Nasamu Udo
-
-Cloud Engineering | Applied AI | SaaS Development
-
-## Disclaimer
-
-This project is an educational demonstration.
-Textbook prices and stock quantities are sample data.
-
 ## Detailed Documentation
 
 - [AWS Architecture Diagram](docs/architecture.md)
@@ -503,3 +491,14 @@ The project includes practical implementation and validation of AWS infrastructu
 
 - [Serverless Monitoring and Failure Queue Validation](docs/serverless-monitoring-validation.md)
 - [Visual Evidence and Implementation Screenshots](docs/evidence/README.md)
+
+## Author
+
+Nasamu Udo
+
+Cloud Engineering | Applied AI | SaaS Development
+
+## Disclaimer
+
+This project is an educational demonstration.
+Textbook prices and stock quantities are sample data.
