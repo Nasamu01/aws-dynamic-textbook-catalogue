@@ -301,7 +301,7 @@ using demonstration textbook data.
 - AWS resource lifecycle management.
 - Infrastructure and application troubleshooting.
 - Cloud resource shutdown and restart procedures.
-- Cloud cost awareness and resource optimization.
+- Cloud cost awareness and resource optimisation.
 - Operational validation and configuration auditing.
 
 ### Version Control and Technical Documentation
@@ -313,77 +313,6 @@ using demonstration textbook data.
 - Security implementation documentation.
 - Operational runbook development.
 - Implementation evidence and test result documentation.
-
-### AWS Cloud Engineering
-
-- AWS infrastructure deployment and configuration.
-- Amazon EC2 instance provisioning and administration.
-- Amazon RDS MySQL database deployment.
-- Amazon VPC networking and security groups.
-- AWS Identity and Access Management (IAM).
-- AWS resource configuration auditing using AWS CLI.
-
-### Linux and Application Deployment
-
-- Amazon Linux 2023 administration.
-- Linux command-line operations and Bash.
-- Python virtual environment management.
-- Flask web application deployment.
-- Gunicorn application server configuration.
-- Apache reverse proxy configuration.
-- Persistent service management using systemd.
-- Application troubleshooting and service recovery.
-
-### Database Engineering and Security
-
-- MySQL relational database administration.
-- Database schema design and SQL queries.
-- Private database connectivity.
-- TLS-encrypted database communication.
-- Database certificate and hostname verification.
-- Least-privilege database access.
-- Parameterized SQL queries.
-- Environment-based credential management.
-
-### Monitoring and Observability
-
-- Amazon CloudWatch metrics and dashboards.
-- EC2 and RDS performance monitoring.
-- CloudWatch alarm configuration.
-- Amazon SNS email notifications.
-- Infrastructure health monitoring.
-- Live metric validation.
-- Alarm state analysis and troubleshooting.
-
-### Serverless Monitoring and Incident Recovery
-
-- AWS Lambda execution error monitoring.
-- Amazon SQS failure-queue monitoring.
-- Event-driven technical notifications.
-- Controlled alarm notification testing.
-- Metric-based failure-queue detection.
-- SQS message inspection and cleanup.
-- Automatic CloudWatch alarm recovery.
-- Incident investigation and operational documentation.
-
-### Cloud Operations and Cost Management
-
-- AWS resource lifecycle management.
-- Infrastructure and application troubleshooting.
-- Cloud resource shutdown and restart procedures.
-- Cloud cost awareness and resource optimization.
-- Operational validation and configuration auditing.
-
-### Version Control and Technical Documentation
-
-- Git and GitHub repository management.
-- Markdown technical documentation.
-- Cloud architecture documentation.
-- Deployment and troubleshooting guides.
-- Security implementation documentation.
-- Operational runbook development.
-- Implementation evidence and test result documentation.
-
 
 ## Author
 
@@ -411,13 +340,13 @@ in the AWS EU (Ireland) region, eu-west-1.
 
 ### CloudWatch Dashboard
 
-A centralized monitoring dashboard was created to provide
+A centralised monitoring dashboard was created to provide
 visibility into application infrastructure performance.
 
 The dashboard includes:
 
-- EC2 CPU Utilization
-- RDS CPU Utilization
+- EC2 CPU Utilisation
+- RDS CPU Utilisation
 - RDS Database Connections
 - RDS Free Storage Space
 - EC2 Network Traffic (NetworkIn and NetworkOut)
