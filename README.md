@@ -314,6 +314,60 @@ using demonstration textbook data.
 - Operational runbook development.
 - Implementation evidence and test result documentation.
 
+## Engineering Lessons Learned
+
+### Cloud Architecture
+
+- Separating the application and database layers improves security and maintainability.
+- Private database deployment reduces unnecessary public exposure.
+- AWS security groups provide granular control over network communication.
+- Cloud architecture should balance security, reliability, performance and cost.
+
+### Application Deployment
+
+- Gunicorn provides a production-oriented application server for Flask.
+- Apache reverse proxy configuration separates public web access from internal application services.
+- systemd enables persistent application services and automatic recovery from process failures.
+- Python virtual environments improve dependency isolation and reproducibility.
+
+### Database Security
+
+- TLS encryption protects database communication in transit.
+- Certificate and hostname verification strengthen database connection security.
+- Least-privilege database accounts reduce the impact of compromised credentials.
+- Parameterised SQL queries help prevent SQL injection.
+- Sensitive credentials should never be committed to source control.
+
+### Monitoring and Observability
+
+- Infrastructure metrics provide visibility into resource health and performance.
+- CloudWatch alarms enable proactive detection of operational issues.
+- Amazon SNS supports automated technical notifications.
+- Monitoring configurations should be validated through controlled testing.
+
+### Serverless Operations and Incident Recovery
+
+- Serverless applications require monitoring even when infrastructure is managed by AWS.
+- SQS failure queues help retain failed messages for investigation.
+- Controlled failure testing helps validate monitoring and notification workflows.
+- Alarm recovery should be verified after resolving the underlying issue.
+
+### Cloud Cost Management
+
+- Unused cloud resources should be reviewed to minimise unnecessary expenditure.
+- Stopping compute resources does not eliminate all associated storage costs.
+- Cloud resource lifecycle management is an essential operational responsibility.
+- Cost awareness should be incorporated throughout the architecture lifecycle.
+
+### Professional Engineering Practices
+
+- Troubleshooting should follow a structured, evidence-based approach.
+- Technical documentation improves reproducibility and maintainability.
+- Architecture diagrams communicate infrastructure design decisions.
+- GitHub provides version control and a platform for demonstrating practical engineering experience.
+- Implementation evidence and test results strengthen the credibility of a technical portfolio.
+
+
 ## Author
 
 Nasamu Udo
