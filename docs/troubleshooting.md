@@ -18,7 +18,7 @@ Investigate problems systematically:
 8. Resolve the identified problem.
 9. Test and document the solution.
 
-## 2. Website Unavailable After EC2 Restart
+## 2. Website Unavailable After EC2 Stop and Start
 
 ### Symptoms
 
@@ -313,23 +313,8 @@ that have already been committed.
 
 Stopped resources can still incur charges.
 
-## 16. Final Lessons Learned
 
-- Troubleshoot one layer at a time.
-- Verify configurations before changing them.
-- Use logs to identify root causes.
-- Protect credentials during troubleshooting.
-- Maintain least-privilege access.
-- Document problems and their solutions.
-- Verify application functionality after changes.
-
-This guide includes encountered problems
-and potential troubleshooting scenarios.
-Not every failure scenario has been tested.
-
----
-
-## 17. CloudWatch Metrics Not Displaying
+## 16. CloudWatch Metrics Not Displaying
 
 ### Possible Causes
 
@@ -347,7 +332,7 @@ Not every failure scenario has been tested.
 - Adjust the dashboard time range.
 - Allow sufficient time for metric publication.
 
-## 18. CloudWatch Alarm Not Triggering
+## 17. CloudWatch Alarm Not Triggering
 
 ### Possible Causes
 
@@ -365,7 +350,7 @@ Not every failure scenario has been tested.
 - Review missing data treatment.
 - Confirm alarm actions are enabled.
 
-## 19. SNS Email Notification Not Received
+## 18. SNS Email Notification Not Received
 
 ### Possible Causes
 
@@ -384,7 +369,7 @@ Not every failure scenario has been tested.
 - Review CloudWatch alarm history.
 - Perform a controlled notification test.
 
-## 20. AWS Lambda Monitoring Validation Failure
+## 19. AWS Lambda Monitoring Validation Failure
 
 ### Possible Causes
 
@@ -405,7 +390,7 @@ Not every failure scenario has been tested.
 
 Maintain least-privilege IAM permissions throughout troubleshooting.
 
-## 21. Related Monitoring Documentation
+## 20. Related Monitoring Documentation
 
 - [CloudWatch Monitoring](cloudwatch-monitoring.md)
 - [Alarm Configuration](alarm-configuration.md)
@@ -414,3 +399,17 @@ Maintain least-privilege IAM permissions throughout troubleshooting.
 - [Serverless Monitoring Validation](serverless-monitoring-validation.md)
 
 The monitoring troubleshooting scenarios above are operational guidance. Not every failure scenario has been deliberately reproduced or tested.
+
+## 21. Final Lessons Learned
+
+- Troubleshoot one layer at a time.
+- Verify configurations before changing them.
+- Use logs to identify root causes.
+- Protect credentials during troubleshooting.
+- Maintain least-privilege access.
+- Document problems and their solutions.
+- Verify application functionality after changes.
+
+This guide includes encountered problems
+and potential troubleshooting scenarios.
+Not every failure scenario has been tested.
